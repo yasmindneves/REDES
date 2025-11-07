@@ -1,0 +1,14 @@
+C:\Users\Micro\Desktop\REDES\NASA\bin\Debug\net8.0\NASA.exe
+C:\Users\Micro\Desktop\REDES\NASA\bin\Debug\net8.0\NASA.deps.json
+C:\Users\Micro\Desktop\REDES\NASA\bin\Debug\net8.0\NASA.runtimeconfig.json
+C:\Users\Micro\Desktop\REDES\NASA\bin\Debug\net8.0\NASA.dll
+C:\Users\Micro\Desktop\REDES\NASA\bin\Debug\net8.0\NASA.pdb
+C:\Users\Micro\Desktop\REDES\NASA\obj\Debug\net8.0\NASA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Micro\Desktop\REDES\NASA\obj\Debug\net8.0\NASA.AssemblyInfoInputs.cache
+C:\Users\Micro\Desktop\REDES\NASA\obj\Debug\net8.0\NASA.AssemblyInfo.cs
+C:\Users\Micro\Desktop\REDES\NASA\obj\Debug\net8.0\NASA.csproj.CoreCompileInputs.cache
+C:\Users\Micro\Desktop\REDES\NASA\obj\Debug\net8.0\NASA.dll
+C:\Users\Micro\Desktop\REDES\NASA\obj\Debug\net8.0\refint\NASA.dll
+C:\Users\Micro\Desktop\REDES\NASA\obj\Debug\net8.0\NASA.pdb
+C:\Users\Micro\Desktop\REDES\NASA\obj\Debug\net8.0\NASA.genruntimeconfig.cache
+C:\Users\Micro\Desktop\REDES\NASA\obj\Debug\net8.0\ref\NASA.dll
